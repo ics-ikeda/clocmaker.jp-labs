@@ -46,7 +46,7 @@
   position: relative;
   height: 84px;
   padding-bottom: 32px;
-  background-image: url('./assets/bg-photo.jpg');
+  background-image: url("./assets/bg-photo.jpg");
   background-repeat: no-repeat;
 }
 
@@ -63,8 +63,8 @@
   width: 100%;
   height: 100px;
   pointer-events: none;
-  content: '';
-  background-image: url('./assets/bg-area.png');
+  content: "";
+  background-image: url("./assets/bg-area.png");
   background-repeat: repeat-x;
   background-size: 50%;
 }

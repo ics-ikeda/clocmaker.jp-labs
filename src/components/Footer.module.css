@@ -4,7 +4,7 @@
   left: 0;
   z-index: 20;
   display: grid;
-  grid-template: '. author .' auto / auto 1fr auto;
+  grid-template: ". author ." auto / auto 1fr auto;
   gap: 8px;
   place-content: center;
   width: 100%;
@@ -57,5 +57,4 @@
   @media (width >= 768px) {
     padding-right: 16px;
   }
-
 }

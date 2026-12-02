@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "eslint",
+    "jsx-a11y",
+    "nextjs",
+    "oxc",
+    "react",
+    "typescript",
+    "unicorn"
+  ],
+  "categories": {
+    "correctness": "warn",
+    "pedantic": "warn",
+    "perf": "warn"
+  }
+}

@@ -1,11 +1,7 @@
 {
   "compilerOptions": {
     "target": "ES2025",
-    "lib": [
-      "dom",
-      "dom.iterable",
-      "ES2025"
-    ],
+    "lib": ["dom", "dom.iterable", "ES2025"],
     "allowJs": false,
     "skipLibCheck": true,
     "strict": true,
@@ -35,9 +31,7 @@
       }
     ],
     "paths": {
-      "@/*": [
-        "./src/*"
-      ]
+      "@/*": ["./src/*"]
     }
   },
   "include": [
